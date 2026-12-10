@@ -1,0 +1,32 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ai-rust-core",
+    "crates/ai-rust-provider-openai",
+    "crates/ai-rust-agent",
+    "crates/ai-rust",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+license = "Apache-2.0"
+repository = "https://github.com/rs-sdk/ai"
+homepage = "https://github.com/rs-sdk/ai"
+readme = "README.md"
+
+[workspace.dependencies]
+async-trait = "0.1"
+async-stream = "0.3"
+futures-core = "0.3"
+futures-util = "0.3"
+reqwest = { version = "0.12", default-features = false, features = ["json", "stream", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "time"] }
+
+[profile.dev]
+debug = 1
+

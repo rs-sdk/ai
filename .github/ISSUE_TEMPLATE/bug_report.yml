@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a reproducible defect
+labels: [bug]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ai-rust version
+    validations:
+      required: true
+  - type: input
+    id: rust
+    attributes:
+      label: Rust version
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Provider and model
+      description: Do not include API keys or secrets.
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      render: rust
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted logs or errors
+      description: Remove authorization headers, tokens, personal data, and sensitive prompts.

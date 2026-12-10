@@ -1,0 +1,13 @@
+/target/
+**/*.rs.bk
+*.profraw
+*.profdata
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+coverage/

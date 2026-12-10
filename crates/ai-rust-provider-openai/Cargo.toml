@@ -1,0 +1,23 @@
+[package]
+name = "ai-rust-provider-openai"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "OpenAI-compatible Chat Completions provider for ai-rust"
+readme = "README.md"
+keywords = ["ai", "openai", "llm", "sdk"]
+categories = ["api-bindings", "asynchronous"]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[dependencies]
+ai-rust-core = { path = "../ai-rust-core", version = "0.1.0" }
+async-stream.workspace = true
+async-trait.workspace = true
+futures-core.workspace = true
+futures-util.workspace = true
+reqwest.workspace = true
+serde_json.workspace = true

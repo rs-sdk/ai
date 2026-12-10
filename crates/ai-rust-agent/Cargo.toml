@@ -1,0 +1,23 @@
+[package]
+name = "ai-rust-agent"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Typed tools and a bounded agent loop for ai-rust"
+readme = "README.md"
+keywords = ["ai", "agent", "llm", "tools"]
+categories = ["api-bindings", "asynchronous", "development-tools"]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[dependencies]
+ai-rust-core = { path = "../ai-rust-core", version = "0.1.0" }
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+async-trait.workspace = true
+tokio.workspace = true

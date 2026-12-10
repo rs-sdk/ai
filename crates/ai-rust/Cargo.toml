@@ -1,0 +1,29 @@
+[package]
+name = "ai-rust"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Composable AI SDK and agent runtime for Rust"
+readme = "README.md"
+keywords = ["ai", "agent", "llm", "sdk", "streaming"]
+categories = ["api-bindings", "asynchronous", "development-tools"]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[features]
+default = ["openai", "agents"]
+openai = ["dep:ai-rust-provider-openai"]
+agents = ["dep:ai-rust-agent"]
+
+[dependencies]
+ai-rust-core = { path = "../ai-rust-core", version = "0.1.0" }
+ai-rust-provider-openai = { path = "../ai-rust-provider-openai", version = "0.1.0", optional = true }
+ai-rust-agent = { path = "../ai-rust-agent", version = "0.1.0", optional = true }
+
+[dev-dependencies]
+futures-util.workspace = true
+tokio.workspace = true
+serde_json.workspace = true
