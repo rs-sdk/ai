@@ -1,0 +1,40 @@
+name: Provider request
+description: Request support for a new model provider or gateway
+title: "Provider: "
+labels: [enhancement, provider]
+body:
+  - type: input
+    id: provider
+    attributes:
+      label: Provider name
+      description: e.g. Anthropic, Google Gemini, Mistral, a gateway, or a self-hosted endpoint.
+    validations:
+      required: true
+  - type: input
+    id: api
+    attributes:
+      label: API type
+      description: e.g. OpenAI-compatible chat completions, Anthropic Messages, custom REST.
+  - type: input
+    id: endpoint
+    attributes:
+      label: Base URL or docs link
+      description: Do not include API keys or secrets.
+  - type: textarea
+    id: features
+    attributes:
+      label: Required features
+      description: Check all that apply.
+      value: |
+        - [ ] Chat completions (non-streaming)
+        - [ ] Streaming (SSE)
+        - [ ] Tool calling
+        - [ ] Structured output / JSON schema
+        - [ ] Vision / multimodal inputs
+        - [ ] Embeddings
+        - [ ] Audio / transcription
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
+      description: Rate limits, auth model, regional endpoints, or prior art in other SDKs.

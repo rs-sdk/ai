@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/rs-sdk/ai/security/advisories/new
+    about: Report vulnerabilities privately via GitHub Security Advisories.
+  - name: Documentation
+    url: https://github.com/rs-sdk/ai/tree/main/docs
+    about: Guides, provider notes, and design documents.
+  - name: Roadmap
+    url: https://github.com/rs-sdk/ai/blob/main/ROADMAP.md
+    about: Planned phases and scope. Open issues track individual roadmap items.
